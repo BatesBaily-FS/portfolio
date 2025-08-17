@@ -1,0 +1,95 @@
+body,
+.background {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #00d91a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #111;
+  border-radius: 2rem;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+  width: 950px;
+  height: 550px;
+  display: grid;
+  grid-column: 1frs 2frs;
+  grid-template-rows: 70px 1fr;
+  position: relative;
+  overflow: visible;
+}
+
+.top-bar {
+  grid-column: 1 / span 2;
+  grid-row: 1;
+  padding: 2rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.sidebar-nav {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 2rem 1rem 1rem 2rem;
+  gap: 1.5rem;
+}
+
+.sidebar-nav a {
+  color: #fff;
+  font-size: 1.2rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.sidebar-nav a:hover {
+  color: #f5f5f5;
+}
+
+main {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 2rem;
+  color: #fff;
+}
+
+main h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+main p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.buttons button {
+  background: #00d91a;
+  color: #000;
+  border-radius: 0.6rem;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
